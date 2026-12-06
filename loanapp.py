@@ -96,6 +96,6 @@ if st.button("Evaluate Loan Application", type="primary", use_container_width=Tr
     
     # Apply business threshold logic (overriding the rigid 50% default)
     if approval_prob >= 0.15:
-        st.success("The prediction is: **Approved** 💲")
+        st.success("The prediction is: **Approved** 💲(Approval probability above 15%)")
     else:
         st.error("The prediction is: **Denied** 🚫 (Approval probability below 15%)")
