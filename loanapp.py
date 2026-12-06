@@ -80,8 +80,6 @@ for col in model_columns:
 
 # Reorder columns to match training order exactly
 input_data_encoded = input_data_encoded[model_columns]
-st.write(type(model))
-st.write(input_data_encoded.T)
 
 # ---------------------------------------------------------
 # 4. PREDICTION & BUSINESS LOGIC
