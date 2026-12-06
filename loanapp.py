@@ -94,9 +94,6 @@ if st.button("Evaluate Loan Application", type="primary", use_container_width=Tr
     # probabilities[1] is the exact probability of a Bad Loan (Class 1)
     approval_prob = probabilities[1] 
     
-    # Display the calculated risk percentage 
-    st.write(f"**Calculated Approval Probability:** {approval_prob*100:.1f}%")
-    
     # Apply business threshold logic (overriding the rigid 50% default)
     if approval_prob >= 0.15:
         st.success("The prediction is: **Approved** 💲")
